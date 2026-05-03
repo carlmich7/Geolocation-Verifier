@@ -1,0 +1,8 @@
+{
+  "name": "OSINT Geolocation Verifier",
+  "description": "A professional-grade OSINT tool for geolocation verification. Analyzes publicly observable visual evidence, architecture, and environmental anchors for journalism, travel, and research. Privacy-first by design.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
